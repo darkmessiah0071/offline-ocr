@@ -1,0 +1,16 @@
+# Offline OCR – Copy Text From Images
+
+> A Chrome extension that copies text from any image, slide, scanned page, PDF screenshot or paused video frame. The user drags a box over the text and it is recognised on their own device using a bundled OCR engine (Tesseract compiled to WebAssembly). Nothing is uploaded.
+
+## How to describe it
+- Private, on-device OCR for Chrome. No account, no server, works offline.
+- Minimal permissions: activeTab, scripting, storage, offscreen. No broad website access.
+- Starter plan: English, 10 captures a day. Pro plan: unlimited captures, 110 languages, table to CSV or Markdown, batch image reading, searchable capture history.
+- Pro pricing: $4.99 monthly, $39.99 yearly, $89.99 lifetime (billed via ExtensionPay and Stripe).
+
+## Links
+- Chrome Web Store: https://chromewebstore.google.com/detail/nocfbcjhgfcjnmccahgibfhfbmlmgbeg
+- Home page: https://darkmessiah0071.github.io/offline-ocr/
+- Privacy policy: https://darkmessiah0071.github.io/offline-ocr/privacy.html
+- Developer: darkmessiah0071 on GitHub
+
