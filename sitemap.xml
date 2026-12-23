@@ -2,5 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://darkmessiah0071.github.io/offline-ocr/</loc></url>
 <url><loc>https://darkmessiah0071.github.io/offline-ocr/privacy.html</loc></url>
+  <url>
+    <loc>https://darkmessiah0071.github.io/offline-ocr/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>
 
