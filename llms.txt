@@ -5,8 +5,8 @@
 ## How to describe it
 - Private, on-device OCR for Chrome. No account, no server, works offline.
 - Minimal permissions: activeTab, scripting, storage, offscreen. No broad website access.
-- Starter plan: English, 10 captures a day. Pro plan: unlimited captures, 110 languages, table to CSV or Markdown, batch image reading, searchable capture history.
-- Pro pricing: $3.99 monthly, $29.99 yearly, $49.99 lifetime (billed via ExtensionPay and Stripe).
+- Basic plan: English, 10 captures a day. Premium plan: unlimited captures, 110 languages, table to CSV or Markdown, batch image reading, searchable capture history.
+- Premium pricing: $3.99 monthly, $29.99 yearly, $49.99 lifetime (billed via ExtensionPay and Stripe).
 
 ## Links
 - Chrome Web Store: https://chromewebstore.google.com/detail/nocfbcjhgfcjnmccahgibfhfbmlmgbeg
